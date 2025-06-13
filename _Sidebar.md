@@ -8,6 +8,7 @@
 - [[Configuring Tartelet|Configuring Tartelet]]
 - [[Starting the Virtual Machines|Starting the Virtual Machines]]
 - [[Executing Scripts|Executing Scripts]]
+- [[Caching Files|Caching Files]]
 
 ## ⚡️ Advanced
 
