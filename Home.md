@@ -8,6 +8,7 @@ Tartelet makes it a breeze to manage up to two GitHub Actions runners in ephemer
 - [[Configuring Tartelet|Configuring Tartelet]]
 - [[Starting the Virtual Machines|Starting the Virtual Machines]]
 - [[Executing Scripts|Executing Scripts]]
+- [[Caching Files|Caching Files]]
 
 ## ⚡️ Advanced
 
