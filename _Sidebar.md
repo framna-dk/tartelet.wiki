@@ -8,7 +8,6 @@
 - [[Configuring Tartelet|Configuring Tartelet]]
 - [[Starting the Virtual Machines|Starting the Virtual Machines]]
 - [[Executing Scripts|Executing Scripts]]
-- [[Caching Files|Caching Files]]
 
 ## ⚡️ Advanced
 
@@ -18,3 +17,5 @@
 - [[Copying a Virtual Machine|Copying a Virtual Machine]]
 - [[Setting Up a Host Machine|Setting Up a Host Machine]]
 - [[Increasing the virtual machine's disk|Increasing the virtual machine's disk]]
+- [[Caching Files|Caching Files]]
+- [[Forwarding arguments to the Tart CLI|Forwarding arguments to the Tart CLI]]
