@@ -44,7 +44,7 @@ Uses the `tart` CLI's `create` command to create a virtual machine. When creatin
 - The size of the disk associated with the virtual machine using the `--disk-size` flag. Make sure this is big enough for the software you want to install.
 - The IPSW containing the operating system to install on the virtual machine using the `--ipsw-file` flag. You can find links to IPSW files on [ipsw.me](https://ipsw.me). 
 
-For example, run the following command to create a virtual machine named `runner` with macOS 13.2.1 and a disk of 80 GB.
+For example, run the following command to create a virtual machine named `runner` with macOS 13.2.1 and a disk of 120 GB.
 
 ```bash
 tart create runner --disk-size=120 --from-ipsw=https://updates.cdn-apple.com/2023WinterFCS/fullrestores/032-48346/EFF99C1E-C408-4E7A-A448-12E1468AF06C/UniversalMac_13.2.1_22D68_Restore.ipsw
